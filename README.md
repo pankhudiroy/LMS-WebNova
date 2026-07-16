@@ -8,10 +8,10 @@ The WebNova LMS Student Dashboard is designed with a focus on user experience, s
 
 
 ## 📸 Preview
-
+### Authentication Page
 ![Authentication Page](LMS1.png)
 
-
+### Dashboard Page
 ![Dashboard Page](LMS2.png)
 
 
