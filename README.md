@@ -6,6 +6,21 @@ A modern, premium, and fully responsive Student Dashboard interface for **WebNov
 
 The WebNova LMS Student Dashboard is designed with a focus on user experience, scalability, and aesthetic appeal. Built using a modern tech stack, it provides a clean interface for students to navigate their academic journey efficiently.
 
+
+## 📸 Preview
+
+![Authentication Page](screenshots/home-decor-mobile-view.png)
+
+
+![Dashboard Page](screenshots/home-decor-website.png)
+
+
+
+## 🚀 Live Demo
+[https://webnova-lms.netlify.app/](https://webnova-lms.netlify.app/)  
+
+
+
 ## 🛠 Tech Stack
 
 *   **Frontend Library:** React.js
